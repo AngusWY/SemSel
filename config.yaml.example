@@ -1,0 +1,14 @@
+paths:
+  codeql_bin: ""
+
+versions:
+  codeql_cli: "2.25.0"
+  codeql_python_pack: "6.0.0"
+
+llm:
+  model: ""
+  base_url: ""
+
+api_key:
+  use_system_default: true
+  hardcoded: ""

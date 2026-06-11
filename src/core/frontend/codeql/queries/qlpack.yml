@@ -1,0 +1,4 @@
+name: break-python-queries
+version: 0.0.0
+dependencies:
+  codeql/python-all: "6.0.0"
